@@ -298,16 +298,16 @@
       .msg{margin:8px 0 0;color:#4d4866}
       .row{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
       button.b{border:0;border-radius:10px;padding:8px 12px;font-weight:600;cursor:pointer;font-size:12.5px}
-      .p{color:#fff;background:linear-gradient(120deg,#6366f1,#a855f7 55%,#ec4899)}
+      .p{color:#fff;background:#1f6f54}
       .s{background:#f3f1fa;color:#15122b}
       .legend{display:flex;gap:10px;margin-top:8px;font-size:11.5px;color:#4d4866}
       .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
-      a{color:#7c3aed}
+      a{color:#1f6f54}
       .ok{color:#15803d;font-weight:600}
       .err{color:#be123c}
     </style>
     <div class="card" role="dialog" aria-label="Offrova autofill">
-      <div class="top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="cfg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6366F1"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#cfg)"/><path d="M30 13.6A12 12 0 1 0 35.6 20.9" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Offrova <button class="x" title="Close" aria-label="Close">×</button></div>
+      <div class="top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="cfg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A7D60"/><stop offset=".55" stop-color="#1F6F54"/><stop offset="1" stop-color="#185A44"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#cfg)"/><path d="M30 13.6A12 12 0 1 0 35.6 20.9" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Offrova <button class="x" title="Close" aria-label="Close">×</button></div>
       <p class="msg" id="msg">This looks like an application form.</p>
       <div class="legend" id="legend" hidden><span><i class="dot" style="background:${STATE.filled}"></i>Filled</span><span><i class="dot" style="background:${STATE.drafted}"></i>AI draft – check</span><span><i class="dot" style="background:${STATE.needs}"></i>You</span></div>
       <div class="row" id="actions"><button class="b p" id="fill">Fill with Offrova</button></div>

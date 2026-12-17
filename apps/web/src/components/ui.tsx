@@ -5,7 +5,7 @@ export function PageHeader({ title, description, actions }: { title: string; des
   return (
     <header className="mb-6 flex flex-wrap items-start justify-between gap-4">
       <div className="min-w-0">
-        <h1 className="text-[1.75rem] font-extrabold tracking-tight text-balance">{title}</h1>
+        <h1 className="text-[1.9rem] leading-tight text-balance">{title}</h1>
         <div className="bg-gradient mt-2 h-1 w-12 rounded-full" aria-hidden />
         {description && <p className="mt-1 max-w-3xl text-sm text-ink-2 text-pretty">{description}</p>}
       </div>
@@ -20,7 +20,7 @@ export function Card({ title, description, actions, children, className = "", id
       {(title || actions) && (
         <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
           <div>
-            {title && <h2 className="text-[15px] font-semibold">{title}</h2>}
+            {title && <h2 className="font-sans text-[15px] font-semibold tracking-normal">{title}</h2>}
             {description && <p className="mt-0.5 text-sm text-ink-2">{description}</p>}
           </div>
           {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
@@ -106,7 +106,7 @@ export function Tabs({ tabs, active, base }: { tabs: { id: string; label: string
           key={t.id}
           href={`${base}${base.includes("?") ? "&" : "?"}tab=${t.id}`}
           aria-current={active === t.id ? "page" : undefined}
-          className={`-mb-px border-b-2 px-3 py-2 text-sm whitespace-nowrap transition ${active === t.id ? "border-[#a855f7] font-semibold text-ink" : "border-transparent text-ink-2 hover:border-line-strong hover:text-ink"}`}
+          className={`-mb-px border-b-2 px-3 py-2 text-sm whitespace-nowrap transition ${active === t.id ? "border-accent font-semibold text-ink" : "border-transparent text-ink-2 hover:border-line-strong hover:text-ink"}`}
         >
           {t.label}
           {t.count !== undefined && <span className="ml-1.5 text-xs text-muted">{t.count}</span>}

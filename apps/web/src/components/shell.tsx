@@ -241,7 +241,7 @@ export function AppShell({ children, user, counts, signOut, banner }: { children
             <div className="ml-auto flex items-center gap-1">
               <Link href="/app/notifications" className="btn btn-ghost btn-sm relative" aria-label={`Notifications${counts["/app/notifications"] ? `, ${counts["/app/notifications"]} unread` : ""}`}>
                 <Icons.Bell className="size-4" />
-                {counts["/app/notifications"] ? <span className="pulse-dot absolute top-1 right-1 size-2 rounded-full bg-[#ec4899]" /> : null}
+                {counts["/app/notifications"] ? <span className="pulse-dot absolute top-1 right-1 size-2 rounded-full bg-highlight" /> : null}
               </Link>
               <ThemeToggle />
               <details className="relative">

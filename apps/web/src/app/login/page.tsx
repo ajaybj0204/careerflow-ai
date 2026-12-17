@@ -59,7 +59,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
         <Link href="/">
           <Logo size={40} />
         </Link>
-        <h1 className="mt-6 text-2xl font-extrabold">
+        <h1 className="mt-6 text-3xl">
           Welcome <span className="text-gradient">back</span>
         </h1>
         <p className="mt-1 text-sm text-ink-2">Gmail access is requested separately, later, only if you choose to connect it.</p>

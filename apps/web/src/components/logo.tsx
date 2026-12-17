@@ -2,7 +2,7 @@ import { useId } from "react";
 
 /**
  * Offrova mark: an "O" that opens into a rising growth line —
- * your career flowing upward. Gradient: indigo → violet → pink.
+ * your career flowing upward. Deep green tile, like an offer letter stamp.
  */
 export function LogoMark({ size = 32, className = "" }: { size?: number; className?: string }) {
   const id = useId().replace(/:/g, "");
@@ -10,9 +10,9 @@ export function LogoMark({ size = 32, className = "" }: { size?: number; classNa
     <svg width={size} height={size} viewBox="0 0 48 48" className={className} role="img" aria-label="Offrova">
       <defs>
         <linearGradient id={`g${id}`} x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#6366F1" />
-          <stop offset="0.55" stopColor="#A855F7" />
-          <stop offset="1" stopColor="#EC4899" />
+          <stop offset="0" stopColor="#2A7D60" />
+          <stop offset="0.55" stopColor="#1F6F54" />
+          <stop offset="1" stopColor="#185A44" />
         </linearGradient>
         <linearGradient id={`s${id}`} x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
           <stop offset="0" stopColor="#fff" stopOpacity="0.35" />
@@ -22,10 +22,10 @@ export function LogoMark({ size = 32, className = "" }: { size?: number; classNa
       <rect width="48" height="48" rx="14" fill={`url(#g${id})`} />
       <rect width="48" height="48" rx="14" fill={`url(#s${id})`} />
       {/* the O */}
-      <path d="M30 13.6A12 12 0 1 0 35.6 20.9" fill="none" stroke="#fff" strokeWidth="4.2" strokeLinecap="round" />
+      <path d="M30 13.6A12 12 0 1 0 35.6 20.9" fill="none" stroke="#FAF7F2" strokeWidth="4.2" strokeLinecap="round" />
       {/* rising growth line leaving the O */}
-      <path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#FAF7F2" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#FAF7F2" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
