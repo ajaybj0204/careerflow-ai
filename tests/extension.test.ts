@@ -11,7 +11,7 @@ describe("Chrome extension", () => {
     expect(m.permissions.sort()).toEqual(["activeTab", "scripting", "storage"]);
     expect(m.host_permissions).toBeUndefined();
     expect(m.content_scripts).toBeUndefined(); // no always-on page access
-    // A background worker exists only to talk to CareerFlow and run the Alt+Shift+F shortcut.
+    // A background worker exists only to talk to Offrova and run the Alt+Shift+F shortcut.
     expect(m.background).toEqual({ service_worker: "background.js", type: "module" });
     expect(m.commands["fill-form"].suggested_key.default).toBe("Alt+Shift+F");
   });

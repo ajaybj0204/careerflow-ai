@@ -9,11 +9,11 @@ import { getCareerContext, renderCareerContext } from "./career-memory";
 // ---------------------------------------------------------------------------
 async function wikipedia(name: string) {
   try {
-    const s = await fetch(`https://en.wikipedia.org/w/api.php?action=opensearch&limit=1&namespace=0&format=json&search=${encodeURIComponent(name + " company")}`, { signal: AbortSignal.timeout(10_000), headers: { "user-agent": "CareerFlowAI/0.1" } });
+    const s = await fetch(`https://en.wikipedia.org/w/api.php?action=opensearch&limit=1&namespace=0&format=json&search=${encodeURIComponent(name + " company")}`, { signal: AbortSignal.timeout(10_000), headers: { "user-agent": "Offrova/0.1" } });
     const [, titles] = (await s.json()) as [string, string[]];
     const title = titles?.[0];
     if (!title) return null;
-    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`, { signal: AbortSignal.timeout(10_000), headers: { "user-agent": "CareerFlowAI/0.1" } });
+    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`, { signal: AbortSignal.timeout(10_000), headers: { "user-agent": "Offrova/0.1" } });
     if (!r.ok) return null;
     const j: any = await r.json();
     if (j.type === "disambiguation") return null;

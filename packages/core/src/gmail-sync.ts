@@ -67,7 +67,7 @@ export async function gmailApiFor(db: Database, userId: string): Promise<GmailAp
           await notify(tx, userId, {
             type: "authorization_expired",
             title: "Reconnect Gmail",
-            body: "Google access for CareerFlow expired or was revoked. Reconnect Gmail to keep tracking applications.",
+            body: "Google access for Offrova expired or was revoked. Reconnect Gmail to keep tracking applications.",
             link: "/app/settings#gmail",
             dedupeKey: `auth-expired:${new Date().toISOString().slice(0, 10)}`,
           });
@@ -537,7 +537,7 @@ export async function incrementalSync(db: Database, userId: string, opts: { dead
         [userId, msg.slice(0, 300)],
       );
       if ((row?.consecutive_failures ?? 0) >= 3 && !(e instanceof GmailAuthError))
-        await notify(tx, userId, { type: "gmail_sync_failure", title: "Gmail sync is failing", body: "CareerFlow could not check Gmail several times. It will keep retrying.", link: "/app/settings#gmail", dedupeKey: `sync-fail:${new Date().toISOString().slice(0, 10)}` });
+        await notify(tx, userId, { type: "gmail_sync_failure", title: "Gmail sync is failing", body: "Offrova could not check Gmail several times. It will keep retrying.", link: "/app/settings#gmail", dedupeKey: `sync-fail:${new Date().toISOString().slice(0, 10)}` });
     });
     throw e;
   }

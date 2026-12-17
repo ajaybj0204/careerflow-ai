@@ -26,7 +26,7 @@ export async function GET(req: Request) {
     ...m.byRole.map((p) => [`Role: ${p.key}`, `${p.submitted} applied / ${p.responded} responses / ${p.interviews} interviews`] as [string, string]),
   ];
   if (sp.get("format") === "pdf") {
-    const blocks: PdfBlock[] = [{ text: "CareerFlow AI · Job search analytics", kind: "title" }, ...rows.map(([k, v]) => ({ text: `${k}: ${v ?? "—"}` })), { text: "Definitions", kind: "heading" }, ...Object.entries(m.definitions).map(([k, v]) => ({ text: `${k}: ${v}`, kind: "bullet" as const }))];
+    const blocks: PdfBlock[] = [{ text: "Offrova · Job search analytics", kind: "title" }, ...rows.map(([k, v]) => ({ text: `${k}: ${v ?? "—"}` })), { text: "Definitions", kind: "heading" }, ...Object.entries(m.definitions).map(([k, v]) => ({ text: `${k}: ${v}`, kind: "bullet" as const }))];
     const pdf = await renderPdf(blocks, { title: "Job search analytics", footer: `Generated ${new Date().toLocaleString("en-IN")}` });
     return new NextResponse(new Uint8Array(pdf), { headers: { "content-type": "application/pdf", "content-disposition": 'attachment; filename="careerflow-analytics.pdf"', "cache-control": "no-store" } });
   }

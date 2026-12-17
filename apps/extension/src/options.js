@@ -17,7 +17,7 @@ form.addEventListener("submit", async (e) => {
     const token = form.elements.token.value.trim();
     // Ask for access to exactly this origin, nothing else
     const granted = await chrome.permissions.request({ origins: [`${appUrl}/*`] });
-    if (!granted) throw new Error("Permission to contact CareerFlow was not granted.");
+    if (!granted) throw new Error("Permission to contact Offrova was not granted.");
     const res = await fetch(`${appUrl}/api/extension/me`, { headers: { authorization: `Bearer ${token}` } });
     if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || `Connection failed (${res.status})`);
     await chrome.storage.local.set({ appUrl, token });

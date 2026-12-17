@@ -9,7 +9,7 @@ export default async function ScamCheck() {
   const history = await withUser((tx) => tx.query("select * from scam_checks order by created_at desc limit 10"));
   return (
     <div className="space-y-6">
-      <PageHeader title="Job Scam Detector" description="Paste a job post, recruiter email or WhatsApp message. CareerFlow lists evidence-based warning signs. It cannot prove a job is genuine and does not accuse anyone." />
+      <PageHeader title="Job Scam Detector" description="Paste a job post, recruiter email or WhatsApp message. Offrova lists evidence-based warning signs. It cannot prove a job is genuine and does not accuse anyone." />
       <div className="grid gap-6 lg:grid-cols-3">
         <Card title="Check a message" className="lg:col-span-2">
           <ResultPanel action={scamAction} kind="scam" submitLabel="Check for warning signs">

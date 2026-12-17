@@ -385,7 +385,7 @@ function OutreachResult({ data }: { data: any }) {
   })();
   return (
     <div className="card space-y-3 p-4">
-      <p className="text-xs text-muted">{data.method === "ai" ? "AI draft" : "Template"} from your application details. CareerFlow never sends messages for you.</p>
+      <p className="text-xs text-muted">{data.method === "ai" ? "AI draft" : "Template"} from your application details. Offrova never sends messages for you.</p>
       {data.subject !== null && <input value={subject} onChange={(e) => setSubject(e.target.value)} className="input" aria-label="Subject" />}
       <textarea value={body} onChange={(e) => setBody(e.target.value)} rows={10} className="input" aria-label="Message" />
       <div className="flex flex-wrap gap-2">

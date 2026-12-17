@@ -21,7 +21,7 @@ export interface GmailMessage {
   labelIds: string[];
 }
 
-/** The subset of the Gmail API that CareerFlow uses. A fake implementation is used in tests. */
+/** The subset of the Gmail API that Offrova uses. A fake implementation is used in tests. */
 export interface GmailApi {
   getProfile(): Promise<{ emailAddress: string; historyId: string }>;
   listMessages(q: string, pageToken?: string, maxResults?: number): Promise<{ messages: GmailMessageRef[]; nextPageToken?: string }>;

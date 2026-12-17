@@ -44,7 +44,7 @@
 
 ## Chrome extension
 - Manifest V3 with `activeTab`, `scripting`, `storage` only; no content scripts, no background page, no broad
-  host permissions. Host access is requested for the user's CareerFlow origin only.
+  host permissions. Host access is requested for the user's Offrova origin only.
 - Reads a page only when the user clicks "Capture". Never stores portal passwords, never submits forms.
   Marking an application as submitted requires an explicit confirmation click.
 - Personal access tokens are random 192-bit values; only a SHA-256 hash is stored; revocable in Settings.

@@ -108,7 +108,7 @@ $("fill").addEventListener("click", async () => {
       box.textContent = `Filled ${r.filled} field${r.filled === 1 ? "" : "s"}${r.resume ? " and attached your resume" : ""}.` +
         (r.drafted ? ` ${r.drafted} AI draft${r.drafted === 1 ? "" : "s"} (yellow) to read and edit.` : "") +
         (r.needs ? ` ${r.needs} left for you (orange).` : "") +
-        (r.missing?.length ? ` Add to your CareerFlow profile to fill more: ${r.missing.join(", ")}.` : "") +
+        (r.missing?.length ? ` Add to your Offrova profile to fill more: ${r.missing.join(", ")}.` : "") +
         " Check everything, then submit on the site.";
     }
   } catch (e) {
@@ -156,7 +156,7 @@ $("form").addEventListener("submit", async (ev) => {
     savedId = r.id;
     f.hidden = true;
     $("saved").hidden = false;
-    $("savedMsg").textContent = r.duplicate ? "This job was already saved — no duplicate created." : "Saved to CareerFlow.";
+    $("savedMsg").textContent = r.duplicate ? "This job was already saved — no duplicate created." : "Saved to Offrova.";
     $("open").href = r.workspaceUrl;
   } catch (e) {
     showError(e.message);

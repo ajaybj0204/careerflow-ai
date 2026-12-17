@@ -15,7 +15,7 @@ export function toCsv(headers: string[], rows: Cell[][]): string {
 export async function toXlsx(sheetName: string, headers: string[], rows: Cell[][]): Promise<Buffer> {
   const { default: ExcelJS } = await import("exceljs");
   const wb = new ExcelJS.Workbook();
-  wb.creator = "CareerFlow AI";
+  wb.creator = "Offrova";
   const ws = wb.addWorksheet(sheetName.slice(0, 31));
   ws.addRow(headers);
   ws.getRow(1).font = { bold: true };

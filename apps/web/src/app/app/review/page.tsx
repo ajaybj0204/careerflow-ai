@@ -24,7 +24,7 @@ export default async function Review() {
     <div className="space-y-5">
       <PageHeader
         title="Needs Review"
-        description="CareerFlow only updates applications automatically when the evidence is clear. Everything uncertain waits here for you — nothing is marked rejected or selected on ambiguous evidence."
+        description="Offrova only updates applications automatically when the evidence is clear. Everything uncertain waits here for you — nothing is marked rejected or selected on ambiguous evidence."
         actions={
           n > 0 ? (
             <ActionButton

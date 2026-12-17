@@ -1,6 +1,6 @@
-// CareerFlow form filler. Runs inside a job application page (injected when you click "Fill this
+// Offrova form filler. Runs inside a job application page (injected when you click "Fill this
 // application", press Alt+Shift+F, or automatically on job sites you allowed).
-// It fills fields from your CareerFlow profile, marks what it did, and NEVER submits the form.
+// It fills fields from your Offrova profile, marks what it did, and NEVER submits the form.
 (function () {
   if (window.__cfFiller) return;
   const M = globalThis.CFMatch;
@@ -14,7 +14,7 @@
   let watchingSubmit = false;
   let busy = false;
 
-  // ───────────── talking to CareerFlow (through the extension's background worker) ─────────────
+  // ───────────── talking to Offrova (through the extension's background worker) ─────────────
   function api(path, method = "GET", body) {
     return new Promise((resolve, reject) => {
       try {
@@ -248,7 +248,7 @@
     const target = f.kind === "radio" ? f.el : f.kind === "file" ? f.el.closest(CONTAINERS) || f.el.parentElement || f.el : f.el;
     if (!target) return;
     target.setAttribute("data-cf-state", state);
-    if (note) target.setAttribute("title", `CareerFlow: ${note}`);
+    if (note) target.setAttribute("title", `Offrova: ${note}`);
   }
 
   // ───────────── job details for AI drafts and tracking ─────────────
@@ -306,11 +306,11 @@
       .ok{color:#15803d;font-weight:600}
       .err{color:#be123c}
     </style>
-    <div class="card" role="dialog" aria-label="CareerFlow autofill">
-      <div class="top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="cfg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6366F1"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#cfg)"/><path d="M33.2 15.6A12 12 0 1 0 33.2 32.4" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>CareerFlow <button class="x" title="Close" aria-label="Close">×</button></div>
+    <div class="card" role="dialog" aria-label="Offrova autofill">
+      <div class="top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="cfg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6366F1"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#cfg)"/><path d="M30 13.6A12 12 0 1 0 35.6 20.9" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M19 28.5l5-5 3.5 3L37 17" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31.5 16.2H37.6V22.3" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Offrova <button class="x" title="Close" aria-label="Close">×</button></div>
       <p class="msg" id="msg">This looks like an application form.</p>
       <div class="legend" id="legend" hidden><span><i class="dot" style="background:${STATE.filled}"></i>Filled</span><span><i class="dot" style="background:${STATE.drafted}"></i>AI draft – check</span><span><i class="dot" style="background:${STATE.needs}"></i>You</span></div>
-      <div class="row" id="actions"><button class="b p" id="fill">Fill with CareerFlow</button></div>
+      <div class="row" id="actions"><button class="b p" id="fill">Fill with Offrova</button></div>
       <div class="row" id="extra"></div>
     </div>`;
     root.querySelector(".x").onclick = () => {
@@ -337,7 +337,7 @@
     busy = true;
     const p = ui();
     try {
-      p?.msg("Filling from your CareerFlow profile…");
+      p?.msg("Filling from your Offrova profile…");
       const [data, prefs] = await Promise.all([api("autofill"), settings()]);
       ensureStyles();
       job = job || readJob();
@@ -386,7 +386,7 @@
           continue;
         }
         if (f.desc.label || f.desc.required) {
-          mark(f, "needs", key && !value ? "not in your CareerFlow profile yet" : "answer this yourself");
+          mark(f, "needs", key && !value ? "not in your Offrova profile yet" : "answer this yourself");
           report.needs++;
         }
         watchForLearning(f);
@@ -468,7 +468,7 @@
       button(`Remember ${learned.size} new answer${learned.size > 1 ? "s" : ""} for next time`, false, async (ev) => {
         ev.target.disabled = true;
         await saveLearned();
-        ev.target.textContent = "Saved to CareerFlow ✓";
+        ev.target.textContent = "Saved to Offrova ✓";
       }),
     );
   }
@@ -535,10 +535,10 @@
         sessionStorage.setItem(key, "1");
         sessionStorage.removeItem("cf-pending-submit");
       } catch {}
-      p?.msg(`<span class="ok">Tracked in CareerFlow as Applied ✓</span><br>${escapeHtml((job || readJob()).roleTitle)} at ${escapeHtml((job || readJob()).company)}. <a href="${r.workspaceUrl}" target="_blank" rel="noopener">Open</a>`);
+      p?.msg(`<span class="ok">Tracked in Offrova as Applied ✓</span><br>${escapeHtml((job || readJob()).roleTitle)} at ${escapeHtml((job || readJob()).company)}. <a href="${r.workspaceUrl}" target="_blank" rel="noopener">Open</a>`);
       p && (p.actions.innerHTML = "");
     } catch (e) {
-      p?.msg(`Could not update CareerFlow: ${escapeHtml(e.message)}`, "err");
+      p?.msg(`Could not update Offrova: ${escapeHtml(e.message)}`, "err");
     }
   }
 

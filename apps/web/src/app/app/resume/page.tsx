@@ -59,7 +59,7 @@ export default async function ResumeStudio({ searchParams }: { searchParams: Pro
                   {r.format === "pdf" && (
                     <div className="mt-3 rounded-lg bg-surface-2 p-3 text-sm">
                       <p className="text-ink-2">
-                        PDFs cannot be edited while keeping their exact layout, so CareerFlow rebuilt an editable DOCX template from it. Download it, check it (and adjust fonts or spacing in Word if you want), then approve it or upload your edited version.
+                        PDFs cannot be edited while keeping their exact layout, so Offrova rebuilt an editable DOCX template from it. Download it, check it (and adjust fonts or spacing in Word if you want), then approve it or upload your edited version.
                       </p>
                       <div className="mt-2 flex flex-wrap items-center gap-2">
                         {r.template_document_id && (

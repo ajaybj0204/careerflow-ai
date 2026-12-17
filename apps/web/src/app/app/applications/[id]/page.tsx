@@ -83,7 +83,7 @@ export default async function Workspace({ params, searchParams }: { params: Prom
       {sp.duplicate && (
         <div className="mb-4">
           <Notice tone="warn" title="Possible duplicate">
-            A matching application already existed, so CareerFlow opened it instead of creating a second record. Tick "Save even if it looks like a duplicate" when adding if this is genuinely a different role.
+            A matching application already existed, so Offrova opened it instead of creating a second record. Tick "Save even if it looks like a duplicate" when adding if this is genuinely a different role.
           </Notice>
         </div>
       )}

@@ -1,4 +1,4 @@
-# CareerFlow AI
+# Offrova
 
 **From job search to job offer, all in one place.** An AI-assisted career platform for job seekers in India:
 one verified career profile and one application database connect job discovery, truthful tailored resumes,

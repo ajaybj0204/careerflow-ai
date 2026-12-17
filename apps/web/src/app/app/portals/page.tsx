@@ -21,7 +21,7 @@ export default async function Portals({ searchParams }: { searchParams: Promise<
   const fresher = d.cp?.user_type === "fresher";
   return (
     <div className="space-y-6">
-      <PageHeader title="Job Portal Hub" description="Open India's major job portals directly, with your keywords. CareerFlow never stores portal passwords and cannot see your accounts on these sites." />
+      <PageHeader title="Job Portal Hub" description="Open India's major job portals directly, with your keywords. Offrova never stores portal passwords and cannot see your accounts on these sites." />
       <Notice tone="info">No job portal guarantees that every listing is genuine. Check suspicious offers with the <a href="/app/scam-check" className="link">Scam Detector</a>.</Notice>
       <form className="card flex flex-wrap items-end gap-3 p-4">
         <div className="min-w-48 flex-1">

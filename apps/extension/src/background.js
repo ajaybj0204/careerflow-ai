@@ -1,4 +1,4 @@
-// Background worker: the only place that talks to CareerFlow (with your extension token),
+// Background worker: the only place that talks to Offrova (with your extension token),
 // runs the Alt+Shift+F shortcut, and turns the automatic Fill button on for job sites you allowed.
 import { JOB_SITES } from "./sites.js";
 import { fillTab } from "./fill-tab.js";
@@ -8,7 +8,7 @@ const CACHE_MS = { autofill: 2 * 60 * 1000, resume: 10 * 60 * 1000 };
 
 async function cfg() {
   const v = await chrome.storage.local.get(["appUrl", "token"]);
-  if (!v.appUrl || !v.token) throw new Error("Connect the extension first: open its Settings and paste your CareerFlow token.");
+  if (!v.appUrl || !v.token) throw new Error("Connect the extension first: open its Settings and paste your Offrova token.");
   return v;
 }
 
@@ -23,7 +23,7 @@ async function api(path, method = "GET", body) {
     body: body ? JSON.stringify(body) : undefined,
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error || `CareerFlow request failed (${res.status})`);
+  if (!res.ok) throw new Error(data.error || `Offrova request failed (${res.status})`);
   if (ttl) cache.set(path, { at: Date.now(), data });
   if (path === "save-answers") cache.delete("autofill");
   return data;
@@ -51,7 +51,7 @@ chrome.commands.onCommand.addListener(async (command, tab) => {
     await chrome.action.setBadgeText({ text: r.errors.length && !r.filled ? "!" : String(r.filled), tabId: tab.id });
   } catch (e) {
     await chrome.action.setBadgeText({ text: "!", tabId: tab.id });
-    console.warn("CareerFlow fill failed:", e.message);
+    console.warn("Offrova fill failed:", e.message);
   }
 });
 

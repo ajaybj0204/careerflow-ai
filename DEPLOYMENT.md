@@ -66,7 +66,7 @@ to PDF from Word/Google Docs.
 2. Settings → Connect Gmail → consent shows read-only Gmail → "connected".
 3. Import last 30 days → progress counts appear → applications created from confirmations; unclear emails in Needs Review.
 4. Send yourself a test "Thank you for applying to <Company>" email → after the next tick (or push) it appears.
-5. Revoke CareerFlow at myaccount.google.com/permissions → next sync shows "Reconnect Gmail" notification.
+5. Revoke Offrova at myaccount.google.com/permissions → next sync shows "Reconnect Gmail" notification.
 6. Upload a DOCX resume → confirm facts → tailor with AI → blocked suggestions show reasons → DOCX opens in Word with the original formatting.
 7. Generate a cover letter and an application package ZIP.
 8. Copilot answers "Why should we hire you?" using only verified facts.

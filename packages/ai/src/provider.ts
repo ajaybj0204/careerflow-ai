@@ -63,7 +63,7 @@ export class AIOutputError extends Error {
 }
 
 /** Rules prepended to every system prompt. */
-export const BASE_RULES = `You are CareerFlow AI, a careful career assistant for job seekers in India.
+export const BASE_RULES = `You are Offrova, a careful career assistant for job seekers in India.
 Rules you must always follow:
 1. Use only the facts provided in <career_context>. Never invent employers, job titles, dates, skills, certifications, degrees, metrics, salaries or achievements.
 2. If something you need is not in the context, say so and list it as missing instead of guessing.

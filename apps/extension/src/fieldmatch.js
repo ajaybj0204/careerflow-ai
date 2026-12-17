@@ -1,4 +1,4 @@
-// CareerFlow form understanding: works out what an application-form field is asking for and which
+// Offrova form understanding: works out what an application-form field is asking for and which
 // profile value answers it. Pure logic (no DOM, no network) so it can be unit-tested.
 // Loaded as a plain script into pages; exposes globalThis.CFMatch.
 (function () {
@@ -16,7 +16,7 @@
   const STOP = new Set("a an the of to for in on at and or is are do does did you your yours we our with be been this that what which how please if any have has us about job role position opening company organisation organization here".split(" "));
   const tokens = (s) => norm(s).split(" ").filter((t) => t && !STOP.has(t));
 
-  /** Questions CareerFlow never answers for you (legal/personal). They are highlighted for you to fill. */
+  /** Questions Offrova never answers for you (legal/personal). They are highlighted for you to fill. */
   const SENSITIVE = /\b(gender|sex|pronouns?|ethnic\w*|race|racial|veterans?|disab\w*|caste|religio\w*|marital|date of birth|birth ?date|dob|age|aadha+r|pan|pan card|passport|ssn|social security|national id|criminal|convict\w*|sexual orientation|nationality)\b/i;
 
   // Ordered: first match wins. `attr` matches name/id/autocomplete/automation ids; `label` matches the visible question.

@@ -1,4 +1,4 @@
-# CareerFlow AI — Implementation Status
+# Offrova — Implementation Status
 
 Last updated: 2026-11-17. This file is the persistent checklist for future sessions. Be strict: only mark something
 **Verified** when it was actually executed.
@@ -140,7 +140,7 @@ Legend
 | Visible, recoverable errors | ✅ toasts, review queue, sync errors in Settings |
 | Deployable and maintainable | ✅ build passes · ⬜ not deployed |
 
-**CareerFlow AI is not production-ready yet**: the live integrations above must be configured and verified first.
+**Offrova is not production-ready yet**: the live integrations above must be configured and verified first.
 
 ## Live verification (2026-11-02, https://careerflow-ajaybj.vercel.app)
 - ✅ Supabase project `careerflow-ai` (Mumbai): 5 migrations applied, RLS on all 60 tables, security advisor clean.

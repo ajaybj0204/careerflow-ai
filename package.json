@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "CareerFlow AI: from job search to job offer, all in one place.",
+  "description": "Offrova: from job search to job offer, all in one place.",
   "workspaces": [
     "apps/*",
     "packages/*"

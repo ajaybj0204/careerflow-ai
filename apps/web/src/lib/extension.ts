@@ -27,7 +27,7 @@ export function cors(req: Request, res: NextResponse) {
 
 export async function withExtension(req: Request, fn: (userId: string) => Promise<unknown>) {
   const uid = await extensionUser(req);
-  if (!uid) return cors(req, NextResponse.json({ error: "Invalid or missing extension token. Create one in CareerFlow → Settings." }, { status: 401 }));
+  if (!uid) return cors(req, NextResponse.json({ error: "Invalid or missing extension token. Create one in Offrova → Settings." }, { status: 401 }));
   if (!rateLimit(`ext:${uid}`, 60, 60_000).ok) return cors(req, NextResponse.json({ error: "Too many requests" }, { status: 429 }));
   try {
     return cors(req, NextResponse.json(await fn(uid)));

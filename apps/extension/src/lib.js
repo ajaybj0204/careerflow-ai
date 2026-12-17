@@ -94,6 +94,6 @@ export function normalizeAppUrl(u) {
   const s = String(u || "").trim().replace(/\/+$/, "");
   if (!/^https?:\/\//.test(s)) throw new Error("App URL must start with http:// or https://");
   const url = new URL(s);
-  if (url.protocol === "http:" && !/^(localhost|127\.0\.0\.1)$/.test(url.hostname)) throw new Error("Use https:// for hosted CareerFlow URLs.");
+  if (url.protocol === "http:" && !/^(localhost|127\.0\.0\.1)$/.test(url.hostname)) throw new Error("Use https:// for hosted Offrova URLs.");
   return url.origin;
 }

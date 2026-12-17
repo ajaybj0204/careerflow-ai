@@ -41,7 +41,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
     connected: ["Gmail connected. Choose how far back to import below.", "good"],
     denied: ["Gmail access was not granted.", "warn"],
     error: ["Gmail connection failed. Please try again.", "bad"],
-    norefresh: ["Google did not return a refresh token. Remove CareerFlow at myaccount.google.com/permissions and connect again.", "bad"],
+    norefresh: ["Google did not return a refresh token. Remove Offrova at myaccount.google.com/permissions and connect again.", "bad"],
     notconfigured: ["Google OAuth is not configured on the server (GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / TOKEN_ENCRYPTION_KEY).", "warn"],
   };
   const row = (label: string, ok: boolean, detail?: string) => (
@@ -56,7 +56,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
       <PageHeader title="Settings" description="Connections, privacy, notifications and your data." />
       {sp.gmail && gmailMsg[sp.gmail] && <Notice tone={gmailMsg[sp.gmail][1]}>{gmailMsg[sp.gmail][0]}</Notice>}
 
-      <Card id="gmail" title="Gmail connection" description="Read-only access to detect application emails. CareerFlow never sends, deletes or changes your email.">
+      <Card id="gmail" title="Gmail connection" description="Read-only access to detect application emails. Offrova never sends, deletes or changes your email.">
         {d.conn ? (
           <div className="space-y-4">
             <div className="flex flex-wrap items-center gap-2 text-sm">
@@ -132,7 +132,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
                 </ActionButton>
               </div>
             </div>
-            <ActionForm action={gmailDisconnectAction} confirm="Disconnect Gmail? CareerFlow will revoke its access and delete stored tokens." className="flex flex-wrap items-center gap-3 border-t border-line pt-3">
+            <ActionForm action={gmailDisconnectAction} confirm="Disconnect Gmail? Offrova will revoke its access and delete stored tokens." className="flex flex-wrap items-center gap-3 border-t border-line pt-3">
               <label className="flex items-center gap-2 text-sm">
                 <input type="checkbox" name="deleteData" /> Also delete imported email metadata
               </label>

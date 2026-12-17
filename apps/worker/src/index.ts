@@ -1,5 +1,5 @@
 /**
- * CareerFlow background worker.
+ * Offrova background worker.
  *
  * Calls the app's scheduler endpoint on an interval so Gmail sync, imports, alerts, follow-ups and
  * reminders run without any browser open. Run it anywhere that can reach the app:
@@ -36,7 +36,7 @@ async function tick() {
 }
 
 async function main() {
-  console.log(`CareerFlow worker → ${APP_URL} every ${INTERVAL / 1000}s${SECRET ? "" : " (no CRON_SECRET: only works against a development server)"}`);
+  console.log(`Offrova worker → ${APP_URL} every ${INTERVAL / 1000}s${SECRET ? "" : " (no CRON_SECRET: only works against a development server)"}`);
   while (!stopping) {
     await tick();
     // Back off when the app is unreachable, up to 10 minutes

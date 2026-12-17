@@ -13,7 +13,7 @@ export default async function LinkedIn() {
   }));
   return (
     <div className="space-y-6">
-      <PageHeader title="LinkedIn & Portfolio Optimization" description="Copy-ready headline, About section, experience descriptions and project write-ups from your verified profile. CareerFlow never changes your LinkedIn, GitHub or portfolio." />
+      <PageHeader title="LinkedIn & Portfolio Optimization" description="Copy-ready headline, About section, experience descriptions and project write-ups from your verified profile. Offrova never changes your LinkedIn, GitHub or portfolio." />
       <Card title="Profile suggestions">
         <ResultPanel action={linkedinAction} kind="linkedin" submitLabel="Generate suggestions" pendingText="Writing…">
           <p className="text-sm text-ink-2">Uses only verified facts. Review everything before posting.</p>

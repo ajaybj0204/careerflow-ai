@@ -94,7 +94,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ c
               From job search to <span className="text-gradient">job offer</span>, all in one place.
             </h1>
             <p className="mt-6 max-w-xl text-lg text-ink-2 text-pretty">
-              CareerFlow AI reads your job emails, tracks every application automatically, tailors your resume truthfully and prepares you for interviews — so you can focus on getting hired.
+              Offrova reads your job emails, tracks every application automatically, tailors your resume truthfully and prepares you for interviews — so you can focus on getting hired.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href="/login" className="btn btn-primary px-6 py-3 text-[15px]">
@@ -148,7 +148,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ c
           <div className="bg-gradient relative overflow-hidden rounded-3xl px-8 py-14 text-center text-white shadow-2xl">
             <div className="absolute -top-20 -right-20 size-64 rounded-full bg-white/15 blur-2xl" aria-hidden />
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Ready to land your next role?</h2>
-            <p className="mx-auto mt-3 max-w-xl text-white/85">Connect your Gmail once. CareerFlow keeps your applications up to date from then on.</p>
+            <p className="mx-auto mt-3 max-w-xl text-white/85">Connect your Gmail once. Offrova keeps your applications up to date from then on.</p>
             <Link href="/login" className="btn mt-7 bg-white px-6 py-3 text-[15px] text-[#7c3aed] shadow-lg hover:-translate-y-0.5 hover:bg-white">
               Start now <ArrowRight className="size-4" />
             </Link>
@@ -159,7 +159,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ c
       <footer className="glass border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 sm:flex-row">
           <Logo size={28} />
-          <p className="max-w-md text-center text-xs text-muted">CareerFlow AI does not guarantee jobs, listings or outcomes. AI suggestions should be reviewed before use.</p>
+          <p className="max-w-md text-center text-xs text-muted">Offrova does not guarantee jobs, listings or outcomes. AI suggestions should be reviewed before use.</p>
           <CreatedBy className="text-sm" />
         </div>
         <div className="border-t border-line py-6 text-center">
@@ -169,7 +169,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ c
               Ajay B J
             </a>
           </p>
-          <p className="mt-1 text-xs text-muted">© {new Date().getFullYear()} CareerFlow AI · Owner: Ajay B J</p>
+          <p className="mt-1 text-xs text-muted">© {new Date().getFullYear()} Offrova · Owner: Ajay B J</p>
         </div>
       </footer>
     </div>

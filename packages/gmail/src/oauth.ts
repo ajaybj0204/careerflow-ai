@@ -1,6 +1,6 @@
 /**
  * Google OAuth for the separate Gmail connection step.
- * Least privilege: gmail.readonly only (CareerFlow never sends, deletes or modifies email).
+ * Least privilege: gmail.readonly only (Offrova never sends, deletes or modifies email).
  * Note: gmail.readonly is a Google "restricted" scope. Public launch requires OAuth app verification
  * and an annual security assessment (CASA). Until then the app works for listed test users only.
  */

@@ -56,7 +56,7 @@ export interface PdfBlock {
 export async function renderPdf(blocks: PdfBlock[], opts: { title?: string; footer?: string } = {}): Promise<Buffer> {
   const doc = await PDFDocument.create();
   if (opts.title) doc.setTitle(pdfSafe(opts.title));
-  doc.setProducer("CareerFlow AI");
+  doc.setProducer("Offrova");
   const regular = await doc.embedFont(StandardFonts.Helvetica);
   const bold = await doc.embedFont(StandardFonts.HelveticaBold);
   const W = 595.28;

@@ -2,22 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>CareerFlow AI</title>
+    <title>Offrova</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <span class="brand"><img src="logo.svg" alt="" width="24" height="24" /><strong>CareerFlow AI</strong></span>
+      <span class="brand"><img src="logo.svg" alt="" width="24" height="24" /><strong>Offrova</strong></span>
       <a href="options.html" target="_blank" id="settings">Settings</a>
     </header>
     <section id="setup" hidden>
-      <p>Connect the extension to your CareerFlow account first.</p>
+      <p>Connect the extension to your Offrova account first.</p>
       <a class="btn primary" href="options.html" target="_blank">Open settings</a>
     </section>
     <section id="main" hidden>
       <div class="fillbox">
         <button id="fill" class="btn primary big">Fill this application</button>
-        <p class="hint">Fills the form on this page from your CareerFlow profile. Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. You review and submit yourself.</p>
+        <p class="hint">Fills the form on this page from your Offrova profile. Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. You review and submit yourself.</p>
         <p id="fillResult" class="note" hidden></p>
       </div>
       <hr />
@@ -30,13 +30,13 @@
         <label>Portal <input name="portal" maxlength="100" /></label>
         <label>Job description <textarea name="description" rows="5"></textarea></label>
         <p class="hint" id="source"></p>
-        <button class="btn primary" type="submit">Save to CareerFlow</button>
+        <button class="btn primary" type="submit">Save to Offrova</button>
       </form>
       <div id="saved" hidden>
         <p class="ok" id="savedMsg"></p>
         <a id="open" class="btn" target="_blank">Open workspace</a>
         <button id="applied" class="btn">I submitted this application</button>
-        <p class="hint">Only click after you have actually submitted on the job site. CareerFlow never submits for you.</p>
+        <p class="hint">Only click after you have actually submitted on the job site. Offrova never submits for you.</p>
       </div>
       <details id="answersBox">
         <summary>Autofill suggestions</summary>

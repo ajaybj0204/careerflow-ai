@@ -196,7 +196,7 @@ export async function buildRecommendations(tx: Tx): Promise<Recommendation[]> {
     if (tr - ur >= 0.1)
       recs.push({ kind: "resume", title: "Tailored resumes are getting more responses", detail: `${Math.round(tr * 100)}% response with tailored resumes (${tailored.submitted} apps) vs ${Math.round(ur * 100)}% without (${untailored.submitted} apps).`, evidence: { tailored, untailored } });
   } else if (m.submitted >= 3) {
-    recs.push({ kind: "resume", title: "Not enough data on resume tailoring yet", detail: `Mark which resume version you submitted for each application. After ${MIN_SAMPLE}+ tailored and ${MIN_SAMPLE}+ untailored applications, CareerFlow can compare their response rates.`, evidence: { tailored, untailored } });
+    recs.push({ kind: "resume", title: "Not enough data on resume tailoring yet", detail: `Mark which resume version you submitted for each application. After ${MIN_SAMPLE}+ tailored and ${MIN_SAMPLE}+ untailored applications, Offrova can compare their response rates.`, evidence: { tailored, untailored } });
   }
 
   if (ctx.profile.avoidRoles.length) {

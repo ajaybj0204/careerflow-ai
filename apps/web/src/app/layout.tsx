@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap", weight: ["400", "500", "600", "700", "800"] });
 
 export const metadata: Metadata = {
-  title: { default: "CareerFlow AI", template: "%s · CareerFlow AI" },
+  title: { default: "Offrova", template: "%s · Offrova" },
   description: "From job search to job offer, all in one place. Created by Ajay B J.",
   authors: [{ name: "Ajay B J", url: "https://ajay-bj-portfolio.netlify.app" }],
   creator: "Ajay B J",

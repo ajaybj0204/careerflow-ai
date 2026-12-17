@@ -149,7 +149,7 @@ export async function prepPlanPdf(plan: Awaited<ReturnType<typeof buildPrepPlan>
     blocks.push({ text: "From your resume", kind: "heading" });
     for (const p of plan.keyPointsFromResume) blocks.push({ text: p, kind: "bullet" });
   }
-  return renderPdf(blocks, { title, footer: "CareerFlow AI quick revision" });
+  return renderPdf(blocks, { title, footer: "Offrova quick revision" });
 }
 
 // ---------------------------------------------------------------------------

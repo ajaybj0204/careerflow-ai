@@ -75,7 +75,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ action: 
     if (action === "autofill") return db.withUser(uid, (tx) => getAutofillData(tx));
     if (action === "resume") {
       const file = await db.withUser(uid, (tx) => getResumeFile(tx));
-      if (!file) throw new Error("No resume uploaded yet. Upload one in CareerFlow → Resume.");
+      if (!file) throw new Error("No resume uploaded yet. Upload one in Offrova → Resume.");
       return file;
     }
     if (action === "me") return { ok: true, appUrl: appUrl() };

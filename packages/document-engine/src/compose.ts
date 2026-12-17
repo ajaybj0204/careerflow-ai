@@ -18,7 +18,7 @@ export async function composeLetterDocx(l: LetterInput): Promise<Buffer> {
   const p = (text: string, opts: { bold?: boolean; size?: number; after?: number } = {}) =>
     new Paragraph({ spacing: { after: opts.after ?? 120 }, children: [new TextRun({ text, bold: opts.bold, size: opts.size ?? 22, font: FONT })] });
   const doc = new Document({
-    creator: "CareerFlow AI",
+    creator: "Offrova",
     title: `Cover letter - ${l.senderName}`,
     sections: [
       {
@@ -84,7 +84,7 @@ export async function composeResumeDocx(input: { name: string; contact: string; 
     }
   }
   const doc = new Document({
-    creator: "CareerFlow AI",
+    creator: "Offrova",
     numbering: {
       config: [
         {
@@ -105,7 +105,7 @@ export async function composeReportDocx(title: string, blocks: { heading?: strin
     if (b.heading) children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: b.heading, font: FONT })] }));
     for (const l of b.lines) children.push(new Paragraph({ bullet: { level: 0 }, children: [new TextRun({ text: l, font: FONT, size: 21 })] }));
   }
-  return Packer.toBuffer(new Document({ creator: "CareerFlow AI", sections: [{ children }] }));
+  return Packer.toBuffer(new Document({ creator: "Offrova", sections: [{ children }] }));
 }
 
 export async function zipFiles(files: { name: string; data: Buffer | Uint8Array | string }[]): Promise<Buffer> {

@@ -12,7 +12,7 @@ export default async function Onboarding() {
   }));
   return (
     <div className="mx-auto max-w-2xl">
-      <PageHeader title="Welcome to CareerFlow AI" description="A few details so recommendations, resumes and interview prep fit you. Everything is editable later in My Career Profile." />
+      <PageHeader title="Welcome to Offrova" description="A few details so recommendations, resumes and interview prep fit you. Everything is editable later in My Career Profile." />
       <ActionForm action={completeOnboarding} className="card space-y-5 p-6">
         <Field label="Your name" htmlFor="fullName">
           <input id="fullName" name="fullName" className="input" defaultValue={data.p?.full_name ?? ""} />

@@ -31,7 +31,7 @@ export interface JobProvider {
 }
 
 async function getJson(url: string): Promise<any> {
-  const res = await fetch(url, { headers: { accept: "application/json", "user-agent": "CareerFlowAI/0.1 (job search assistant)" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(url, { headers: { accept: "application/json", "user-agent": "Offrova/0.1 (job search assistant)" }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }

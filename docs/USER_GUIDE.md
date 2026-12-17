@@ -1,4 +1,4 @@
-# CareerFlow AI — user guide
+# Offrova — user guide
 
 ## 1. Set up once
 1. **Sign in** and complete onboarding (career stage, target roles, roles to avoid, locations, CTC).
@@ -12,8 +12,8 @@
 - **Chrome extension**: on any job page click *Capture this job posting*, check the details, *Save*.
 - **Fill application forms**: on an application form, click the extension's *Fill this application* (or press **Alt+Shift+F**).
   Green = filled from your profile, yellow = AI draft to read and edit, orange = for you (personal questions, missing facts, custom dropdowns).
-  Check everything and submit on the site yourself; CareerFlow never submits. Answers you type are remembered for the next form, and after a
-  confirmed submission the job is marked *Applied* in CareerFlow. In the extension settings, *Allow on job sites* shows a *Fill with CareerFlow*
+  Check everything and submit on the site yourself; Offrova never submits. Answers you type are remembered for the next form, and after a
+  confirmed submission the job is marked *Applied* in Offrova. In the extension settings, *Allow on job sites* shows a *Fill with Offrova*
   button by itself on Greenhouse, Lever, Workday, Naukri and other job sites (not LinkedIn).
 
 ## 3. Prepare and apply
@@ -25,7 +25,7 @@
 
 ## 4. Track
 - **Applications**: filters, bulk updates, CSV/Excel export, timeline.
-- **Needs Review**: confirm emails CareerFlow was unsure about. Nothing is marked rejected or selected on unclear evidence.
+- **Needs Review**: confirm emails Offrova was unsure about. Nothing is marked rejected or selected on unclear evidence.
 - **Dashboard / Calendar**: today's actions, interviews, assessment deadlines, follow-ups.
 
 ## 5. Interviews and growth
